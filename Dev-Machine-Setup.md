@@ -49,7 +49,7 @@ export NVM_DIR="$HOME/.nvm"
 ```
 
 ```
-$ nvm install v7.10.0 && nvm use 7.10.0 && nvm alias default 7.10.0
+$ nvm install 10 && nvm use 10 && nvm alias default 10
 $ npm install gulp -g
 ```
 
